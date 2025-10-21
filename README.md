@@ -1,7 +1,7 @@
 # DPM_Prototypes
 
 This repository contains the verified standalone prototypes referenced in 
-**Appendix "Design Deliverables and Prototype Implementations"** of the thesis.
+**Appendix "Design Deliverables and Prototype Implementations"** of the EngD thesis.
 
 Each prototype explores a specific design decision in the Discrete Particle Method (DPM) solver:
 - main_omp.cpp — Shared-memory OpenMP demonstrator for the force–integration loop  
